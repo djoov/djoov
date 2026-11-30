@@ -141,6 +141,11 @@ A retrieval-augmented generation pipeline that runs 100% locally on Ollama, so d
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=djoov&show_icons=true&hide_border=true&theme=transparent&title_color=1f4fbf&icon_color=1f4fbf&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=djoov&layout=compact&hide_border=true&theme=transparent&title_color=1f4fbf&langs_count=6" alt="Most used languages" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/djoov/djoov/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/djoov/djoov/output/github-snake.svg" width="100%" alt="A snake eating the contribution grid" />
+</picture>
+
 </div>
 
 ### `05` Outside the terminal
