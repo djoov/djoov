@@ -1,105 +1,151 @@
- <div align="center">
+<div align="center">
 
-# Hey, I'm Jovi 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0b1b3f,55:1f4fbf,100:8fb0ff&text=Jovi&fontColor=ffffff&fontSize=72&fontAlignY=36&desc=Curious%20about%20systems.%20Curious%20about%20what%20makes%20them%20secure.&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Jovi: Curious about systems. Curious about what makes them secure." />
 
-**Informatics Student · AI Enthusiast · Developer in Progress**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&duration=2800&pause=900&color=8FB0FF&center=true&vCenter=true&width=560&lines=Informatics+student+%C2%B7+Institut+Perbanas;Main+direction%3A+cybersecurity;Hardening%2C+monitoring%2C+breaking+things+on+purpose;Building+local+AI+tools+on+the+side" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&duration=2800&pause=900&color=1F4FBF&center=true&vCenter=true&width=560&lines=Informatics+student+%C2%B7+Institut+Perbanas;Main+direction%3A+cybersecurity;Hardening%2C+monitoring%2C+breaking+things+on+purpose;Building+local+AI+tools+on+the+side" alt="Informatics student, main direction: cybersecurity" />
+</picture>
 
-*Building things, exploring ideas, and learning how systems work.*
+<br />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=8B8CF6&center=true&vCenter=true&width=480&lines=Exploring+AI+%26+Knowledge+Systems;Building+Fullstack+Applications;Learning+Cybersecurity;Curious+by+default.)](https://git.io/typing-svg)
+[![Portfolio](https://img.shields.io/badge/thisisjovi.com-1f4fbf?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.thisisjovi.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vanjouvi)
+[![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanjouvi260@gmail.com)
+[![Instagram](https://img.shields.io/badge/@thisis.jovi-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thisis.jovi)
 
-[LinkedIn](https://linkedin.com/in/vanjouvi) · [Email](mailto:vanjoui260@gmail.com) · [GitHub](https://github.com/djoov)
+<img src="https://komarev.com/ghpvc/?username=djoov&label=profile%20views&color=1f4fbf&style=flat-square" alt="Profile views" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f4fbf,100:8fb0ff&height=2" width="100%" alt="" />
 
-### A little about me
+### `00` About
 
-I'm an Informatics student at **Institut Perbanas**, interested in the intersection of AI, software engineering, and cybersecurity.
+I'm an Informatics student at **Institut Perbanas**. Cybersecurity is where I'm heading; AI, software engineering and Web3 are the side roads I keep taking because they teach me how systems are built before I learn how they fail.
 
-I enjoy understanding how things work, from building applications and experimenting with local AI models to exploring how systems can be made more secure.
+I'm not claiming mastery. This profile is a log of what I've built, what I'm still building, and what I learned along the way.
 
-I don't have everything figured out yet. I'm here to build, experiment, make mistakes, and get better at turning ideas into something useful.
-
-```python
-jovi = {
-    "interests": ["AI", "Fullstack", "Cybersecurity"],
-    "exploring": ["RAG", "Knowledge Graphs", "Red Teaming"],
-    "philosophy": "Learn by building."
-}
+```yaml
+whoami: jovi
+direction: cybersecurity
+also_into: [local AI, fullstack, web3]
+learning_by: building it, hardening it, then trying to break it
 ```
 
-### What keeps me curious
+### `01` Now
+
+- 🛡️ **Network Monitoring System**: a Zabbix + Nagios setup with active/passive checks and SOC-style alerting. *In progress.*
+- 🔎 **Ngulik**: finding Indonesian slang in public comments with a human-in-the-loop NLP loop. *In progress.*
+- 🚀 **Software Deployment & Implementation**: team repo with CI on GitHub Actions and evidence for every claim. *3 of 5 milestones.*
+- 🎓 **Amydora LMS**: workshop platform with Midtrans payments and e-certificates. *In progress.*
+
+### `02` Selected work
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**01 / AI & Data**
+#### 🔐 NakamotoX
+<sub>`SECURITY` · Python · FastAPI · Laravel 12 · Docker</sub>
 
-Exploring local LLMs, RAG pipelines, and knowledge graphs to make information more useful and connected.
+An X-ray for cryptography: shows ChaCha20 and the Caesar cipher working in real time, down to the bitwise ARX operations. Team project for a cryptography course.
 
-<sub>Python · Ollama · ChromaDB · Neo4j</sub>
-
-</td>
-<td width="33%" valign="top">
-
-**02 / Web Engineering**
-
-Building fullstack applications with an interest in clean interfaces, practical features, and maintainable systems.
-
-<sub>Next.js · React · TypeScript · Node.js</sub>
+[Repo](https://github.com/djoov/kripto_simulator) · [Case study](https://www.thisisjovi.com/projects/nakamotox)
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**03 / Security**
+#### 📡 API Observability Lab
+<sub>`SECURITY` · Python · TLS · Fernet · Kali Linux</sub>
 
-Learning to think like both a builder and a tester, with an interest in Linux, network security, and ethical hacking.
+A controlled two-way lab between Windows and a Kali VM: from plaintext HTTP to HTTPS to encrypted payloads, then real Ollama traffic through an HTTPS gateway, with every request correlated.
 
-<sub>Linux · Docker · Kali Linux · Networking</sub>
+[Repo](https://github.com/djoov/API_Logging)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧱 Windows Server 2019 Hardening
+<sub>`SECURITY` · Blue team · CIS Benchmark v2.0.0</sub>
+
+Selected Level 1 CIS recommendations applied through Local Security Policy: firewall rules, audit policy and User Account Control.
+
+[Case study](https://www.thisisjovi.com/projects/windows-server-hardening)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🗣️ Ngulik
+<sub>`AI` · Python · NLP · TF-IDF · SQLite</sub>
+
+A laptop-only tool that starts from a few seed words, collects comments, filters spam and suggests new slang. A human approves, and every approved word seeds the next round.
+
+[Repo](https://github.com/djoov/ngulik) · [Case study](https://www.thisisjovi.com/projects/ngulik)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🪙 DonasiKuy
+<sub>`WEB3` · Solidity · Ethereum · Flask · Web3.py</sub>
+
+Hybrid crowdfunding dApp: fund flows are recorded on a smart contract so they stay transparent, with a Flask bridge and RPC caching.
+
+[Repo](https://github.com/djoov/donation_truffle) · [Case study](https://www.thisisjovi.com/projects/donasikuy)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧠 RAG Pipeline Lokal
+<sub>`AI` · Python · Ollama · nomic-embed-text</sub>
+
+A retrieval-augmented generation pipeline that runs 100% locally on Ollama, so documents never leave the machine. Modified from pixegami's simple-rag-pipeline.
+
+[Repo](https://github.com/djoov/RAG_Pipeline_Local)
 
 </td>
 </tr>
 </table>
 
-### Things I've built & explored
+<details>
+<summary><b>More projects</b></summary>
+<br />
 
-**DonasiKuy**  
-A decentralized donation platform exploring smart contracts, tokens, and blockchain-based transactions.
+| Project | Area | What it is |
+|---|---|---|
+| [MicroCreds](https://microcreds.id/) | Web3 | Issue and verify digital credentials recorded through an Ethereum smart contract |
+| [Platform YHDN](https://www.hidanus.or.id/) | Software | Social information and donation platform with admin dashboard and member portal (Next.js, Prisma) |
+| [MekanikHub](https://www.thisisjovi.com/projects/mekanikhub) | Software | Cross-platform POS for auto-repair shops with offline sync and thermal printing (Flutter) |
+| [B2B Invoice & PO System](https://www.thisisjovi.com/projects/invoice-system) | Software | Purchase orders, invoices and delivery notes synced in real time (React, Supabase) |
+| [RAG to Operator](https://www.thisisjovi.com/projects/rag-agent) | AI | Local agent that researches PDFs and drafts reports (DSPy, LlamaIndex, browser-use) |
+| [CTF practice](https://www.thisisjovi.com/projects/ctf-competitions) | Security | Web exploitation, cryptography, forensics, reverse engineering and OSINT |
 
-**MicroCreds**  
-A blockchain-based certificate verification concept designed to make credential validation more trustworthy.
+</details>
 
-**Local RAG Experiments**  
-Exploring how local language models, vector databases, and knowledge graphs can work together to retrieve more meaningful answers.
+### `03` Toolbox
 
-*Different projects, one recurring question: how can technology solve a real problem?*
-
-### Technologies I work with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,flutter,firebase,docker,linux,git&perline=11" alt="Technology stack" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash,docker,py,fastapi,ts,nextjs,react,nodejs,laravel,flutter,solidity,postgres,firebase,git&perline=8" alt="Linux, Kali, Bash, Docker, Python, FastAPI, TypeScript, Next.js, React, Node.js, Laravel, Flutter, Solidity, PostgreSQL, Firebase, Git" />
 </p>
 
-<sub>
-AI & Data: Ollama · ChromaDB · Neo4j · LangChain
-</sub>
+<p align="center"><sub>Also: Zabbix · Nagios · CIS Benchmark · Ollama · ChromaDB · LlamaIndex · DSPy · Prisma · Supabase</sub></p>
 
-### A glimpse of GitHub
+### `04` Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=djoov&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=djoov&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=djoov&show_icons=true&hide_border=true&theme=transparent&title_color=1f4fbf&icon_color=1f4fbf&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=djoov&layout=compact&hide_border=true&theme=transparent&title_color=1f4fbf&langs_count=6" alt="Most used languages" />
 
 </div>
 
-### Outside the terminal
+### `05` Outside the terminal
 
-Usually listening to **.Feast**, overthinking *One Piece* theories, or thinking about ideas that probably deserve a proper README of their own.
+Usually listening to **.Feast**, overthinking *One Piece* theories, or sketching ideas that probably deserve a README of their own.
 
 > "The best way to understand a system is to build one, question it, and see where it breaks."
 
@@ -107,6 +153,6 @@ Usually listening to **.Feast**, overthinking *One Piece* theories, or thinking 
 
 <sub>Still learning. Still building. One commit at a time.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0b1b3f,55:1f4fbf,100:8fb0ff&animation=twinkling" width="100%" alt="" />
 
 </div>
