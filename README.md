@@ -9,7 +9,7 @@
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/thisisjovi.com-1f4fbf?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.thisisjovi.com)
+[![Portfolio](https://img.shields.io/badge/thisisjovi.vercel.app-1f4fbf?style=for-the-badge&logo=googlechrome&logoColor=white)](https://thisisjovi.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vanjouvi)
 [![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanjouvi260@gmail.com)
 [![Instagram](https://img.shields.io/badge/@thisis.jovi-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thisis.jovi)
@@ -51,7 +51,7 @@ learning_by: building it, hardening it, then trying to break it
 
 An X-ray for cryptography: shows ChaCha20 and the Caesar cipher working in real time, down to the bitwise ARX operations. Team project for a cryptography course.
 
-[Repo](https://github.com/djoov/kripto_simulator) · [Case study](https://www.thisisjovi.com/projects/nakamotox)
+[Repo](https://github.com/djoov/kripto_simulator) · [Case study](https://thisisjovi.vercel.app/projects/nakamotox)
 
 </td>
 <td width="50%" valign="top">
@@ -73,7 +73,7 @@ A controlled two-way lab between Windows and a Kali VM: from plaintext HTTP to H
 
 Selected Level 1 CIS recommendations applied through Local Security Policy: firewall rules, audit policy and User Account Control.
 
-[Case study](https://www.thisisjovi.com/projects/windows-server-hardening)
+[Case study](https://thisisjovi.vercel.app/projects/windows-server-hardening)
 
 </td>
 <td width="50%" valign="top">
@@ -83,7 +83,7 @@ Selected Level 1 CIS recommendations applied through Local Security Policy: fire
 
 A laptop-only tool that starts from a few seed words, collects comments, filters spam and suggests new slang. A human approves, and every approved word seeds the next round.
 
-[Repo](https://github.com/djoov/ngulik) · [Case study](https://www.thisisjovi.com/projects/ngulik)
+[Repo](https://github.com/djoov/ngulik) · [Case study](https://thisisjovi.vercel.app/projects/ngulik)
 
 </td>
 </tr>
@@ -95,7 +95,7 @@ A laptop-only tool that starts from a few seed words, collects comments, filters
 
 Hybrid crowdfunding dApp: fund flows are recorded on a smart contract so they stay transparent, with a Flask bridge and RPC caching.
 
-[Repo](https://github.com/djoov/donation_truffle) · [Case study](https://www.thisisjovi.com/projects/donasikuy)
+[Repo](https://github.com/djoov/donation_truffle) · [Case study](https://thisisjovi.vercel.app/projects/donasikuy)
 
 </td>
 <td width="50%" valign="top">
@@ -119,10 +119,10 @@ A retrieval-augmented generation pipeline that runs 100% locally on Ollama, so d
 |---|---|---|
 | [MicroCreds](https://microcreds.id/) | Web3 | Issue and verify digital credentials recorded through an Ethereum smart contract |
 | [Platform YHDN](https://www.hidanus.or.id/) | Software | Social information and donation platform with admin dashboard and member portal (Next.js, Prisma) |
-| [MekanikHub](https://www.thisisjovi.com/projects/mekanikhub) | Software | Cross-platform POS for auto-repair shops with offline sync and thermal printing (Flutter) |
-| [B2B Invoice & PO System](https://www.thisisjovi.com/projects/invoice-system) | Software | Purchase orders, invoices and delivery notes synced in real time (React, Supabase) |
-| [RAG to Operator](https://www.thisisjovi.com/projects/rag-agent) | AI | Local agent that researches PDFs and drafts reports (DSPy, LlamaIndex, browser-use) |
-| [CTF practice](https://www.thisisjovi.com/projects/ctf-competitions) | Security | Web exploitation, cryptography, forensics, reverse engineering and OSINT |
+| [MekanikHub](https://thisisjovi.vercel.app/projects/mekanikhub) | Software | Cross-platform POS for auto-repair shops with offline sync and thermal printing (Flutter) |
+| [B2B Invoice & PO System](https://thisisjovi.vercel.app/projects/invoice-system) | Software | Purchase orders, invoices and delivery notes synced in real time (React, Supabase) |
+| [RAG to Operator](https://thisisjovi.vercel.app/projects/rag-agent) | AI | Local agent that researches PDFs and drafts reports (DSPy, LlamaIndex, browser-use) |
+| [CTF practice](https://thisisjovi.vercel.app/projects/ctf-competitions) | Security | Web exploitation, cryptography, forensics, reverse engineering and OSINT |
 
 </details>
 
