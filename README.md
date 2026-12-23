@@ -1,163 +1,130 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0b1b3f,55:1f4fbf,100:8fb0ff&text=Jovi&fontColor=ffffff&fontSize=72&fontAlignY=36&desc=Curious%20about%20systems.%20Curious%20about%20what%20makes%20them%20secure.&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Jovi: Curious about systems. Curious about what makes them secure." />
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&duration=2800&pause=900&color=8FB0FF&center=true&vCenter=true&width=560&lines=Informatics+student+%C2%B7+Institut+Perbanas;Main+direction%3A+cybersecurity;Hardening%2C+monitoring%2C+breaking+things+on+purpose;Building+local+AI+tools+on+the+side" />
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&duration=2800&pause=900&color=1F4FBF&center=true&vCenter=true&width=560&lines=Informatics+student+%C2%B7+Institut+Perbanas;Main+direction%3A+cybersecurity;Hardening%2C+monitoring%2C+breaking+things+on+purpose;Building+local+AI+tools+on+the+side" alt="Informatics student, main direction: cybersecurity" />
+  <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg" />
+  <img src="assets/hero.svg" width="100%" alt="Nur Akhmad Van Jouvi. Curious about how systems work, and what makes them secure. Open to IT internships." />
 </picture>
 
-<br />
+<p>
+<a href="https://djooveazt.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" /><img src="assets/btn-portfolio-light.svg" height="36" alt="Portfolio" /></picture></a>
+<a href="https://djooveazt.my.id/cv/CV-Nur-Akhmad-Van-Jouvi-EN.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cv-dark.svg" /><img src="assets/btn-cv-light.svg" height="36" alt="View CV" /></picture></a>
+<a href="https://www.linkedin.com/in/vanjouvi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img src="assets/btn-linkedin-light.svg" height="36" alt="LinkedIn" /></picture></a>
+<a href="mailto:vanjouvi260@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" height="36" alt="Email" /></picture></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/djooveazt.my.id-1f4fbf?style=for-the-badge&logo=googlechrome&logoColor=white)](https://djooveazt.my.id)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vanjouvi)
-[![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanjouvi260@gmail.com)
-[![Instagram](https://img.shields.io/badge/@thisis.jovi-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thisis.jovi)
+Hi, I'm Jovi. I study Informatics Engineering at Perbanas Institute in Jakarta, and I'm looking for an **IT internship**, ideally in cybersecurity.
 
-<img src="https://komarev.com/ghpvc/?username=djoov&label=profile%20views&color=1f4fbf&style=flat-square" alt="Profile views" />
+- **AI Research Intern** at Swiss German University, since August 2025
+- **[eJPT](https://certs.ine.com/70b73719-8076-4131-9255-21d93f58a3bf)** (Junior Penetration Tester) from INE, December 2026
+- **Co-founder** of [Syntax Genesis](https://discord.gg/43envQNhAQ), a free Indonesian-language tech community on Discord
+- **Volunteer web developer** at [Yayasan Hidayah Dharma Nusantara](https://www.hidanus.or.id/)
 
-</div>
+## What I'm working on
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f4fbf,100:8fb0ff&height=2" width="100%" alt="" />
+### Watching AI traffic that is encrypted
 
-### `00` About
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/traffic-mobile-dark.svg" />
+  <source media="(max-width: 640px)" srcset="assets/traffic-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/traffic-dark.svg" />
+  <img src="assets/traffic-light.svg" width="100%" alt="A client sends encrypted requests through a gateway to a local model. Right key: 200. Gateway without the key: 403. Altered payload: 400." />
+</picture>
 
-I'm an Informatics student at **Institut Perbanas**. Cybersecurity is where I'm heading; AI, software engineering and Web3 are the side roads I keep taking because they teach me how systems are built before I learn how they fail.
+What can you still see when requests to an AI model are encrypted? In my own lab I send them through an HTTPS gateway and check what each log and packet capture still shows. For plain API calls I can already match all three records of one request. For model traffic, that part is not done yet.
 
-I'm not claiming mastery. This profile is a log of what I've built, what I'm still building, and what I learned along the way.
+[See the lab](https://github.com/djoov/API_Logging)
 
-```yaml
-whoami: jovi
-direction: cybersecurity
-also_into: [local AI, fullstack, web3]
-learning_by: building it, hardening it, then trying to break it
-```
+### Moving wallet keys off the server
 
-### `01` Now
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/keys-mobile-dark.svg" />
+  <source media="(max-width: 640px)" srcset="assets/keys-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/keys-dark.svg" />
+  <img src="assets/keys-light.svg" width="100%" alt="Today one server holds every private key. My thesis designs a version where each user holds their own key. Design in progress." />
+</picture>
 
-- 🛡️ **Network Monitoring System**: a Zabbix + Nagios setup with active/passive checks and SOC-style alerting. *In progress.*
-- 🔎 **Ngulik**: finding Indonesian slang in public comments with a human-in-the-loop NLP loop. *In progress.*
-- 🚀 **Software Deployment & Implementation**: team repo with CI on GitHub Actions and evidence for every claim. *3 of 5 milestones.*
-- 🎓 **Amydora LMS**: workshop platform with Midtrans payments and e-certificates. *In progress.*
+My thesis starts from DonasiKuy, a blockchain donation app whose server holds every user's wallet key. I'm designing a version where the keys stay with each user, and mapping the threats with STRIDE.
 
-### `02` Selected work
+[Read about DonasiKuy](https://djooveazt.my.id/projects/donasikuy)
+
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://djooveazt.my.id/projects/korpus-osint"><img src="assets/projects/korpus.webp" width="100%" alt="Screenshot of Korpus" /></a>
 
-#### 🔐 NakamotoX
-<sub>`SECURITY` · Python · FastAPI · Laravel 12 · Docker</sub>
+**Korpus**<br />
+An investigation workspace for public sources. Every answer points to the passage it came from, and Korpus says so when the evidence is not enough.
 
-An X-ray for cryptography: shows ChaCha20 and the Caesar cipher working in real time, down to the bitwise ARX operations. Team project for a cryptography course.
-
-[Repo](https://github.com/djoov/kripto_simulator) · [Case study](https://djooveazt.my.id/projects/nakamotox)
+[Case study](https://djooveazt.my.id/projects/korpus-osint) | [Code](https://github.com/djoov/korpus-osint)
 
 </td>
 <td width="50%" valign="top">
+<a href="https://djooveazt.my.id/projects/nakamotox"><img src="assets/projects/nakamotox.webp" width="100%" alt="Screenshot of NakamotoX" /></a>
 
-#### 📡 API Observability Lab
-<sub>`SECURITY` · Python · TLS · Fernet · Kali Linux</sub>
+**NakamotoX**<br />
+Shows step by step how a cipher scrambles a message, down to single bits. It covers ChaCha20, the cipher at the top of this page. A team project.
 
-A controlled two-way lab between Windows and a Kali VM: from plaintext HTTP to HTTPS to encrypted payloads, then real Ollama traffic through an HTTPS gateway, with every request correlated.
-
-[Repo](https://github.com/djoov/API_Logging)
+[Case study](https://djooveazt.my.id/projects/nakamotox) | [Code](https://github.com/djoov/kripto_simulator)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://djooveazt.my.id/projects/annur-motor"><img src="assets/projects/annur.webp" width="100%" alt="Screenshot of Annur Motor" /></a>
 
-#### 🧱 Windows Server 2019 Hardening
-<sub>`SECURITY` · Blue team · CIS Benchmark v2.0.0</sub>
+**Annur Motor**<br />
+A point-of-sale and stock app in real use at a parts shop, plus a catalogue site for buyers.
 
-Selected Level 1 CIS recommendations applied through Local Security Policy: firewall rules, audit policy and User Account Control.
-
-[Case study](https://djooveazt.my.id/projects/windows-server-hardening)
+[Case study](https://djooveazt.my.id/projects/annur-motor) | [Live site](https://annurmotor.vercel.app)
 
 </td>
 <td width="50%" valign="top">
+<a href="https://djooveazt.my.id/projects/platform-yhdn"><img src="assets/projects/yayasan.webp" width="100%" alt="Screenshot of Yayasan Hidayah Dharma Nusantara" /></a>
 
-#### 🗣️ Ngulik
-<sub>`AI` · Python · NLP · TF-IDF · SQLite</sub>
+**Yayasan Hidayah Dharma Nusantara**<br />
+A foundation's website for information and donations, with a member portal and an admin dashboard.
 
-A laptop-only tool that starts from a few seed words, collects comments, filters spam and suggests new slang. A human approves, and every approved word seeds the next round.
-
-[Repo](https://github.com/djoov/ngulik) · [Case study](https://djooveazt.my.id/projects/ngulik)
+[Case study](https://djooveazt.my.id/projects/platform-yhdn) | [Live site](https://www.hidanus.or.id/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://djooveazt.my.id/projects/mini-ftp"><img src="assets/projects/miniftp.webp" width="100%" alt="Screenshot of Mini-FTP" /></a>
 
-#### 🪙 DonasiKuy
-<sub>`WEB3` · Solidity · Ethereum · Flask · Web3.py</sub>
+**Mini-FTP**<br />
+A home-made file transfer server that logs every session and refuses attempts to read files outside its folder.
 
-Hybrid crowdfunding dApp: fund flows are recorded on a smart contract so they stay transparent, with a Flask bridge and RPC caching.
-
-[Repo](https://github.com/djoov/donation_truffle) · [Case study](https://djooveazt.my.id/projects/donasikuy)
+[Case study](https://djooveazt.my.id/projects/mini-ftp) | [Code](https://github.com/djoov/network_programming/tree/main/proyek_miniftp)
 
 </td>
 <td width="50%" valign="top">
+<a href="https://djooveazt.my.id/projects/kantin-kampus"><img src="assets/projects/kantin.webp" width="100%" alt="Screenshot of Kantin Kampus" /></a>
 
-#### 🧠 RAG Pipeline Lokal
-<sub>`AI` · Python · Ollama · nomic-embed-text</sub>
+**Kantin Kampus**<br />
+A small app with a full release pipeline: automated tests, staging, approval for production, rollback, and backups tested through failure drills.
 
-A retrieval-augmented generation pipeline that runs 100% locally on Ollama, so documents never leave the machine. Modified from pixegami's simple-rag-pipeline.
-
-[Repo](https://github.com/djoov/RAG_Pipeline_Local)
+[Case study](https://djooveazt.my.id/projects/kantin-kampus) | [Code](https://github.com/djoov/sdi-final-kantin)
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>More projects</b></summary>
-<br />
+Also in progress: [Mini SOC Home Lab](https://djooveazt.my.id/projects/mini-soc-home-lab), [EduSlot](https://djooveazt.my.id/projects/eduslot) and [Ngulik](https://github.com/djoov/ngulik). [See all projects](https://djooveazt.my.id/projects)
 
-| Project | Area | What it is |
-|---|---|---|
-| [MicroCreds](https://microcreds.id/) | Web3 | Issue and verify digital credentials recorded through an Ethereum smart contract |
-| [Platform YHDN](https://www.hidanus.or.id/) | Software | Social information and donation platform with admin dashboard and member portal (Next.js, Prisma) |
-| [MekanikHub](https://djooveazt.my.id/projects/mekanikhub) | Software | Cross-platform POS for auto-repair shops with offline sync and thermal printing (Flutter) |
-| [B2B Invoice & PO System](https://djooveazt.my.id/projects/invoice-system) | Software | Purchase orders, invoices and delivery notes synced in real time (React, Supabase) |
-| [RAG to Operator](https://djooveazt.my.id/projects/rag-agent) | AI | Local agent that researches PDFs and drafts reports (DSPy, LlamaIndex, browser-use) |
-| [CTF practice](https://djooveazt.my.id/projects/ctf-competitions) | Security | Web exploitation, cryptography, forensics, reverse engineering and OSINT |
+## Toolkit
 
-</details>
+- **Security:** Wazuh, Burp Suite, Wireshark, TShark, Kali Linux, CIS Benchmarks, STRIDE
+- **Monitoring:** Zabbix, Nagios
+- **Software:** Python, TypeScript, Next.js, React, FastAPI, Flask, Flutter, PostgreSQL, Docker, GitHub Actions
+- **AI:** Ollama, RAG, pgvector
+- **Web3:** Solidity, Truffle, Web3.py
 
-### `03` Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,docker,py,fastapi,ts,nextjs,react,nodejs,laravel,flutter,solidity,postgres,firebase,git&perline=8" alt="Linux, Kali, Bash, Docker, Python, FastAPI, TypeScript, Next.js, React, Node.js, Laravel, Flutter, Solidity, PostgreSQL, Firebase, Git" />
-</p>
-
-<p align="center"><sub>Also: Zabbix · Nagios · CIS Benchmark · Ollama · ChromaDB · LlamaIndex · DSPy · Prisma · Supabase</sub></p>
-
-### `04` Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=djoov&show_icons=true&hide_border=true&theme=transparent&title_color=1f4fbf&icon_color=1f4fbf&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=djoov&layout=compact&hide_border=true&theme=transparent&title_color=1f4fbf&langs_count=6" alt="Most used languages" />
+## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/djoov/djoov/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/djoov/djoov/output/github-snake.svg" width="100%" alt="A snake eating the contribution grid" />
+  <img src="https://raw.githubusercontent.com/djoov/djoov/output/github-snake.svg" width="100%" alt="A snake eating my contribution grid" />
 </picture>
 
-</div>
-
-### `05` Outside the terminal
-
-Usually listening to **.Feast**, overthinking *One Piece* theories, or sketching ideas that probably deserve a README of their own.
-
-> "The best way to understand a system is to build one, question it, and see where it breaks."
-
-<div align="center">
-
-<sub>Still learning. Still building. One commit at a time.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0b1b3f,55:1f4fbf,100:8fb0ff&animation=twinkling" width="100%" alt="" />
-
-</div>
+Away from the terminal, I'm usually listening to .Feast or overthinking *One Piece* theories.
