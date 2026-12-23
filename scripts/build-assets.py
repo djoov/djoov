@@ -11,9 +11,9 @@ FONT,OUT=sys.argv[1],sys.argv[2];os.makedirs(OUT,exist_ok=True)
 _t=TTFont(FONT);_t.flavor=None;_b=io.BytesIO();_t.save(_b);RAW=_b.getvalue()
 
 def font_css(chars):
-    f=TTFont(io.BytesIO(RAW));o=subset.Options();o.layout_features=['kern','tnum','ccmp','mark'];o.notdef_outline=False
+    f=TTFont(io.BytesIO(RAW),recalcTimestamp=False);o=subset.Options();o.layout_features=['kern','tnum','ccmp','mark'];o.notdef_outline=False
     s=subset.Subsetter(o);s.populate(text=chars);s.subset(f);f.flavor='woff';b=io.BytesIO();f.save(b)
-    return "@font-face{font-family:M;font-weight:200 900;src:url(data:font/woff;base64,%s)}"%base64.b64encode(b.getvalue()).decode()
+    return "@font-face{font-family:M;font-display:swap;font-weight:200 900;src:url(data:font/woff;base64,%s)}"%base64.b64encode(b.getvalue()).decode()
 
 LIGHT=dict(base='#f4f5f8',tint='#ffffff',txt='#0b1030',txt2='#4a4e66',line='#dcdee5',chip='#e9ebf1',accent='#2347e6',on='#ffffff',ok='#157347',bad='#b3261e')
 DARK=dict(base='#0b0d17',tint='#141826',txt='#ffffff',txt2='#c3c6d0',line='#2b3040',chip='#23283a',accent='#9fb4ff',on='#0b1030',ok='#5fd39a',bad='#ff9b93')
@@ -177,11 +177,11 @@ def keys(name,p,mobile):
 
 def button(name,p,label,w,primary):
     f,t=(p['txt'],p['base']) if primary else (p['tint'],p['txt'])
-    b=f'<rect x=".5" y=".5" width="{w-1}" height="39" rx="19.5" fill="{f}" stroke="{f if primary else p["line"]}"/>'+T(w/2,25.2,label,15,t,650,'middle')
+    b=f'<rect x=".5" y=".5" width="{w-1}" height="39" rx="19.5" fill="{f}" stroke="{f if primary else p["line"]}"/>'+T(w/2,25.5,label,16,t,650,'middle')
     svg(name,w,40,b,'',label,p,False)
 
 hero('hero',False);hero('hero-mobile',True)
 for th,p in(('light',LIGHT),('dark',DARK)):
     for fn,n in((wire,'traffic'),(keys,'keys')):
         fn(f'{n}-{th}',p,False);fn(f'{n}-mobile-{th}',p,True)
-    for n,l,w,pr in(('portfolio','Portfolio',100,True),('cv','View CV',90,False),('linkedin','LinkedIn',92,False),('email','Email',72,False)): button(f'btn-{n}-{th}',p,l,w,pr)
+    for n,l,w,pr in(('portfolio','Portfolio',92,True),('cv','View CV',82,False),('linkedin','LinkedIn',84,False),('email','Email',62,False)): button(f'btn-{n}-{th}',p,l,w,pr)

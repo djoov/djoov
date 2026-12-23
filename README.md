@@ -1,13 +1,15 @@
+<p>
 <picture>
   <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg" />
   <img src="assets/hero.svg" width="100%" alt="Nur Akhmad Van Jouvi. Curious about how systems work, and what makes them secure. Open to IT internships." />
 </picture>
+</p>
 
 <p>
-<a href="https://djooveazt.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" /><img src="assets/btn-portfolio-light.svg" height="36" alt="Portfolio" /></picture></a>
-<a href="https://djooveazt.my.id/cv/CV-Nur-Akhmad-Van-Jouvi-EN.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cv-dark.svg" /><img src="assets/btn-cv-light.svg" height="36" alt="View CV" /></picture></a>
-<a href="https://www.linkedin.com/in/vanjouvi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img src="assets/btn-linkedin-light.svg" height="36" alt="LinkedIn" /></picture></a>
-<a href="mailto:vanjouvi260@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" height="36" alt="Email" /></picture></a>
+<a href="https://djooveazt.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" /><img src="assets/btn-portfolio-light.svg" height="32" alt="Portfolio" /></picture></a>
+<a href="https://djooveazt.my.id/cv/CV-Nur-Akhmad-Van-Jouvi-EN.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cv-dark.svg" /><img src="assets/btn-cv-light.svg" height="32" alt="View CV" /></picture></a>
+<a href="https://www.linkedin.com/in/vanjouvi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img src="assets/btn-linkedin-light.svg" height="32" alt="LinkedIn" /></picture></a>
+<a href="mailto:vanjouvi260@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" height="32" alt="Email" /></picture></a>
 </p>
 
 Hi, I'm Jovi. I study Informatics Engineering at Perbanas Institute in Jakarta, and I'm looking for an **IT internship**, ideally in cybersecurity.
@@ -21,12 +23,14 @@ Hi, I'm Jovi. I study Informatics Engineering at Perbanas Institute in Jakarta, 
 
 ### Watching AI traffic that is encrypted
 
+<p>
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/traffic-mobile-dark.svg" />
   <source media="(max-width: 640px)" srcset="assets/traffic-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/traffic-dark.svg" />
   <img src="assets/traffic-light.svg" width="100%" alt="A client sends encrypted requests through a gateway to a local model. Right key: 200. Gateway without the key: 403. Altered payload: 400." />
 </picture>
+</p>
 
 What can you still see when requests to an AI model are encrypted? In my own lab I send them through an HTTPS gateway and check what each log and packet capture still shows. For plain API calls I can already match all three records of one request. For model traffic, that part is not done yet.
 
@@ -34,12 +38,14 @@ What can you still see when requests to an AI model are encrypted? In my own lab
 
 ### Moving wallet keys off the server
 
+<p>
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/keys-mobile-dark.svg" />
   <source media="(max-width: 640px)" srcset="assets/keys-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/keys-dark.svg" />
   <img src="assets/keys-light.svg" width="100%" alt="Today one server holds every private key. My thesis designs a version where each user holds their own key. Design in progress." />
 </picture>
+</p>
 
 My thesis starts from DonasiKuy, a blockchain donation app whose server holds every user's wallet key. I'm designing a version where the keys stay with each user, and mapping the threats with STRIDE.
 
@@ -122,9 +128,11 @@ Also in progress: [Mini SOC Home Lab](https://djooveazt.my.id/projects/mini-soc-
 
 ## Activity
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/djoov/djoov/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/djoov/djoov/output/github-snake.svg" width="100%" alt="A snake eating my contribution grid" />
 </picture>
+</p>
 
 Away from the terminal, I'm usually listening to .Feast or overthinking *One Piece* theories.
