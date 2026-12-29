@@ -43,13 +43,15 @@ What can you still see when requests to an AI model are encrypted? In my own lab
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/keys-mobile-dark.svg" />
   <source media="(max-width: 640px)" srcset="assets/keys-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/keys-dark.svg" />
-  <img src="assets/keys-light.svg" width="100%" alt="Today one server holds every private key. My thesis designs a version where each user holds their own key. Design in progress." />
+  <img src="assets/keys-light.svg" width="100%" alt="Before, one server held every private key. Now each user holds their own key. Threat evaluation still in progress." />
 </picture>
 </p>
 
-My thesis starts from DonasiKuy, a blockchain donation app whose server holds every user's wallet key. I'm designing a version where the keys stay with each user, and mapping the threats with STRIDE.
+My thesis starts from DonasiKuy, a blockchain donation app whose server used to hold every user's wallet key. Now users sign each transaction in their own MetaMask, and I'm evaluating how the threats changed with STRIDE. It runs on the Sepolia test network, so no real money is involved.
 
-[Read about DonasiKuy](https://djooveazt.my.id/projects/donasikuy)
+<a href="https://donasikuy.com"><img src="assets/projects/donasikuy.webp" width="100%" alt="DonasiKuy home page, with a 3D fox and live block data from the Sepolia test network" /></a>
+
+[Open donasikuy.com](https://donasikuy.com) | [Case study](https://djooveazt.my.id/projects/donasikuy)
 
 ## Projects
 

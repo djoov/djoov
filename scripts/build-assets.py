@@ -147,22 +147,22 @@ def keys(name,p,mobile):
     if mobile:
         W,H=400,344;sx,sy,sw,sh=20,48,360,84
         slots=[(sx+52+i*80,sy+42) for i in range(4)];ww,wh=84,88;wal=[(20+i*92,206) for i in range(4)]
-        b+=T(20,34,'Today: one server holds every key',15,p['txt'],700)+T(20,190,'My design: each user holds their own',15,p['txt'],700)
+        b+=T(20,34,'Before: one server held every key',15,p['txt'],700)+T(20,190,'Now: each user holds their own',15,p['txt'],700)
         dst=[(x+ww/2-8,y+34) for x,y in wal];note=(20,322)
     else:
         W,H=880,236;sx,sy,sw,sh=40,64,280,108
         slots=[(sx+44+i*62,sy+54) for i in range(4)];ww,wh=99,108;wal=[(408+i*111,64) for i in range(4)]
-        b+=T(40,44,'Today: one server holds every key',17,p['txt'],700)+T(408,44,'My design: each user holds their own',17,p['txt'],700)
+        b+=T(40,44,'Before: one server held every key',17,p['txt'],700)+T(408,44,'Now: each user holds their own',17,p['txt'],700)
         dst=[(x+ww/2-8,y+42) for x,y in wal];note=(40,206)
     b+=f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" rx="8" fill="{p["tint"]}" stroke="{p["line"]}"/>'
     k=f'0%,{pc(1.2,D)}{{opacity:1}}{pc(3.4,D)},{pc(D-1.2,D)}{{opacity:0}}{pc(D-.5,D)},100%{{opacity:1}}'
-    css+=f'@keyframes sv{{{k}}}.sv{{animation:sv {D}s linear infinite}}'
+    css+=f'@keyframes sv{{{k}}}.sv{{opacity:0;animation:sv {D}s linear infinite}}'
     b+=f'<rect class="sv" x="{sx}" y="{sy}" width="{sw}" height="{sh}" rx="8" fill="none" stroke="{p["bad"]}" stroke-width="2.5"/>'
     for i,(x,y) in enumerate(wal):
         b+=f'<rect x="{x}" y="{y}" width="{ww}" height="{wh}" rx="8" fill="{p["tint"]}" stroke="{p["line"]}"/>'+T(x+ww/2,y+wh-18,f'User {i+1}',13 if mobile else 14,p['txt2'],600,'middle')
         t=1.4+i*.35
         k=f'0%,{pc(t+.8,D)}{{opacity:0}}{pc(t+1.05,D)},{pc(D-1.2,D)}{{opacity:1}}{pc(D-.8,D)},100%{{opacity:0}}'
-        css+=f'@keyframes w{i}{{{k}}}.w{i}{{opacity:0;animation:w{i} {D}s linear infinite}}'
+        css+=f'@keyframes w{i}{{{k}}}.w{i}{{opacity:1;animation:w{i} {D}s linear infinite}}'
         b+=f'<rect class="w{i}" x="{x}" y="{y}" width="{ww}" height="{wh}" rx="8" fill="none" stroke="{p["ok"]}" stroke-width="2.5"/>'
     for i,((x0,y0),(x1,y1)) in enumerate(zip(slots,dst)):
         x0-=8;s=1.15
@@ -170,10 +170,10 @@ def keys(name,p,mobile):
     for i,((x0,y0),(x1,y1)) in enumerate(zip(slots,dst)):
         x0-=8;t=1.4+i*.35
         k=f'0%,{pc(t,D)}{{transform:translate({x0}px,{y0}px) scale(1.15)}}{pc(t+1,D)},{pc(D-1.2,D)}{{transform:translate({x1}px,{y1}px) scale(1.15)}}{pc(D-.4,D)},100%{{transform:translate({x0}px,{y0}px) scale(1.15)}}'
-        css+=f'@keyframes k{i}{{{k}}}.k{i}{{transform:translate({x0}px,{y0}px) scale(1.15);animation:k{i} {D}s cubic-bezier(.5,0,.2,1) infinite}}'
+        css+=f'@keyframes k{i}{{{k}}}.k{i}{{transform:translate({x1}px,{y1}px) scale(1.15);animation:k{i} {D}s cubic-bezier(.5,0,.2,1) infinite}}'
         b+=f'<path class="k{i}" d="{KEY}" fill="{p["accent"]}"/>'
-    b+=T(note[0],note[1],'Design in progress, not built yet',13 if mobile else 14,p['txt2'],500)
-    svg(name,W,H,b,css,'Today one server holds every private key. The thesis designs a version where each user holds their own key. Design in progress.',p)
+    b+=T(note[0],note[1],'Threat evaluation still in progress',13 if mobile else 14,p['txt2'],500)
+    svg(name,W,H,b,css,'Before, one server held every private key. Now each user holds their own key. Threat evaluation still in progress.',p)
 
 def button(name,p,label,w,primary):
     f,t=(p['txt'],p['base']) if primary else (p['tint'],p['txt'])
